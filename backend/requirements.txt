@@ -1,0 +1,7 @@
+Django>=5.2,<5.3
+djangorestframework>=3.15,<4
+djangorestframework-simplejwt>=5.3,<6
+django-cors-headers>=4.4,<5
+requests>=2.31,<3
+# Only needed if you switch the database to MySQL (see README):
+PyMySQL>=1.1,<2
